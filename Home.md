@@ -1,0 +1,1 @@
+Welcome to the my-article wiki! In this article, I discussed step by step guide on how to build high-value-minded communities in Nigeria. I discussed the concepts of value and importance of value in our society.
